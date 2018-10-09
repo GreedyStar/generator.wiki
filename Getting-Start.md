@@ -1,12 +1,10 @@
 ## 添加依赖
 
-`    
-<dependency>
-    <groupId>com.greedystar</groupId>
-    <artifactId>generator</artifactId>
-    <version>1.0.1</version>
-</dependency>
-`
+    <dependency>
+        <groupId>com.greedystar</groupId>
+        <artifactId>generator</artifactId>
+        <version>1.0.1</version>
+    </dependency>
 
   
 ## 配置框架
