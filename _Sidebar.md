@@ -5,13 +5,13 @@
     * [定义模板文件](https://github.com/GreedyStar/generator/wiki/Getting-Start#%E5%AE%9A%E4%B9%89%E6%A8%A1%E6%9D%BF%E6%96%87%E4%BB%B6)
     * [配置公共参数](https://github.com/GreedyStar/generator/wiki/Getting-Start#%E9%85%8D%E7%BD%AE%E5%85%AC%E5%85%B1%E5%8F%82%E6%95%B0)
 
-## 生成代码
+## [生成代码](https://github.com/GreedyStar/generator/wiki/%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81)
 
-* [单表关系](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [一对多关系](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-* [多对多关系](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [单表关系](https://github.com/GreedyStar/generator/wiki/%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81#%E5%8D%95%E8%A1%A8%E5%85%B3%E7%B3%BB)
+* [一对多关系](https://github.com/GreedyStar/generator/wiki/%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81#%E4%B8%80%E5%AF%B9%E5%A4%9A%E5%85%B3%E7%B3%BB)
+* [多对多关系](https://github.com/GreedyStar/generator/wiki/%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81#%E5%A4%9A%E5%AF%B9%E5%A4%9A%E5%85%B3%E7%B3%BB)
 
-## 参数描述
+## [参数描述](https://github.com/GreedyStar/generator/wiki/%E5%8F%82%E6%95%B0%E6%8F%8F%E8%BF%B0)
 
-* [Invoker 参数](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [模板文件参数](http://stackoverflow.com/search?q=kingfisher)
+* [Invoker 参数](https://github.com/GreedyStar/generator/wiki/%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81#%E5%A4%9A%E5%AF%B9%E5%A4%9A%E5%85%B3%E7%B3%BB)
+* [模板文件参数](https://github.com/GreedyStar/generator/wiki/%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81#%E5%A4%9A%E5%AF%B9%E5%A4%9A%E5%85%B3%E7%B3%BB)
