@@ -5,7 +5,7 @@
     * [定义模板文件](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [配置公共参数](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
-## 开始生成代码
+## 生成代码
 
 * [单表关系](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [一对多关系](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
