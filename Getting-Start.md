@@ -32,18 +32,13 @@
 	    entity: entity
 	    mapper: mappers
 
-上述配置将会生成如下路径的代码：
+上述配置将会生成如下路径的代码和Mapper文件：
 
-    com.greedystar.test
-        controller
-            UserController.java 
-        service
-            UserService.java 
-        dao
-            UserDao.java 
-        entity
-            User.java 
-    mappers/XXXMapper.xml  
+    com.greedystar.test.controller.UserController.java 
+    com.greedystar.test.service.UserService.java 
+    com.greedystar.test.dao.UserDao.java 
+    com.greedystar.test.entity.User.java 
+    mappers/UserMapper.xml  
 
 框架为用户提供了默认的配置文件，如下：
 
