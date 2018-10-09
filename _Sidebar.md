@@ -13,5 +13,5 @@
 
 ## [参数描述](https://github.com/GreedyStar/generator/wiki/%E5%8F%82%E6%95%B0%E6%8F%8F%E8%BF%B0)
 
-* [Invoker 参数](https://github.com/GreedyStar/generator/wiki/%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81#%E5%A4%9A%E5%AF%B9%E5%A4%9A%E5%85%B3%E7%B3%BB)
-* [模板文件参数](https://github.com/GreedyStar/generator/wiki/%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81#%E5%A4%9A%E5%AF%B9%E5%A4%9A%E5%85%B3%E7%B3%BB)
+* [Invoker 参数](https://github.com/GreedyStar/generator/wiki/%E5%8F%82%E6%95%B0%E6%8F%8F%E8%BF%B0#invoker-%E5%8F%82%E6%95%B0)
+* [模板文件参数](https://github.com/GreedyStar/generator/wiki/%E5%8F%82%E6%95%B0%E6%8F%8F%E8%BF%B0#%E6%A8%A1%E6%9D%BF%E6%96%87%E4%BB%B6%E5%8F%82%E6%95%B0)
