@@ -1,4 +1,4 @@
-## Getting Start
+## [Getting Start](https://github.com/GreedyStar/generator/wiki/Getting-Start)
 
 * [添加依赖](https://github.com/GreedyStar/generator/wiki/Getting-Start#%E6%B7%BB%E5%8A%A0%E4%BE%9D%E8%B5%96)
 * [配置框架](https://github.com/GreedyStar/generator/wiki/Getting-Start#%E9%85%8D%E7%BD%AE%E6%A1%86%E6%9E%B6)
