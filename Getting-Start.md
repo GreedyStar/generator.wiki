@@ -17,7 +17,7 @@
 
 ####  注意：若需要自定义模板，则需在项目目录的 resources/ftls/ 目录下放置框架所需的所有模板文件，且保证模板文件名与默认一致。其中，Mapper.ftl 用于单表关系和一对多关系，Mapper_M2M.ftl为多对多关系。
 #### 示例如下 ：
-![]()
+![image](https://github.com/GreedyStar/generator/raw/master/screenshots/ftl_examples.jpg)
   
 ### 配置公共参数
 
