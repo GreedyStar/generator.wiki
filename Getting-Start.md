@@ -1,6 +1,6 @@
 ## 添加依赖
 
-目前已经支持到1.0.1版本，修复了1.0.0中存在的一些问题，pom中添加依赖如下：
+目前1.0.0由于存在BUG已经废弃，请大家使用新版1.0.1，pom中添加依赖如下：
 
     <dependency>
         <groupId>com.greedystar</groupId>
