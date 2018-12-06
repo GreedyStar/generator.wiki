@@ -7,7 +7,4 @@ Generator 是一款基于数据库表生成相应Java代码的工具，代码模
 > * 生成包含简单的增、删、查、改操作的Mapper文件
 > * 生成Controller、Service、Dao代码
 
-### Release note：
-* v1.0.0 框架基本功能，支持连接本地MySql数据库
-* v1.0.1 修复默认模板文件中存在的错误
-* v1.1.0 支持连接远程MySql、Oracle、SqlServer数据库（可配置）
+### Release note ：[GreedyStar/generator/Releases](https://github.com/GreedyStar/generator/releases)
