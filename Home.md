@@ -7,4 +7,4 @@ Generator 是一款基于数据库表生成相应Java代码的工具，代码模
 > * 生成包含简单的增、删、查、改操作的Mapper文件
 > * 生成Controller、Service、Dao代码
 
-### Release note ：[GreedyStar/generator/Releases](https://github.com/GreedyStar/generator/releases)
+### 各版本新特性请参考Release Note ：[GreedyStar/generator/Releases](https://github.com/GreedyStar/generator/releases)
