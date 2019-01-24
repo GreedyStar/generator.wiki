@@ -21,7 +21,10 @@
 ![image](https://github.com/GreedyStar/generator/raw/master/screenshots/ftl_examples.jpg)
 
 其中，Mapper.ftl 用于单表关系和一对多关系，Mapper_M2M.ftl为多对多关系。
-####  注意：Mapper_M2M.ftl 自1.2.0版起移除，后续版本中单表、一对多、多对多关系均使用 Mapper.ftl 模板，请用户尤其注意新版本中代码模板自定义过程。
+####  注意：
+自1.2.0版起，移除 Mapper_M2M.ftl，后续版本中单表、一对多、多对多关系均使用 Mapper.ftl 模板，请用户尤其注意新版本中代码模板自定义过程。
+
+自1.2.1版起，添加 Interface.ftl，用于支持Service层接口和实现类的代码结构。
 
 ####  若无自定义模板的需求，则无需进行以上操作，框架会使用默认代码模板。
 
