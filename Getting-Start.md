@@ -33,7 +33,7 @@
 用户需在项目的 resources 目录下创建 generator.yaml 文件，配置代码生成器的公共参数 ，示例如下：
 
 ```
-db: // since：v1.1.0
+db: # since：v1.1.0
   url: jdbc:mysql://localhost:3306/generator-demo
   username: root
   password: 
@@ -41,11 +41,14 @@ author: GreedyStar
 packageName: com.greedystar.test
 path:
   controller: controller
-  service: service
+  service: service.impl
+  interf: service # since：v1.2.1
   dao: dao
   entity: entity
   mapper: mybatis
 ```
+
+####  特别注意：path节点下的配置是可选的，例如不配置 controller，则框架不会为用户生成 Controller 层的相关代码。1.2.1 版本的新配置 interf 表示 Service 接口的包路径，若不配置则表示不使用接口加实现类的代码结构，框架不为用户生成Service接口。
 
 上述配置将会生成如下路径的代码和Mapper文件：
 
@@ -53,6 +56,7 @@ src/main/java 目录下：
 ```
 com.greedystar.test.controller.UserController.java 
 com.greedystar.test.service.UserService.java 
+com.greedystar.test.service.impl.UserServiceImpl.java 
 com.greedystar.test.dao.UserDao.java 
 com.greedystar.test.entity.User.java
 ```
