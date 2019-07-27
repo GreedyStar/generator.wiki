@@ -17,7 +17,7 @@
 用户需在项目的 resources 目录下创建 generator.yaml 文件，配置代码生成器的公共参数 ，示例如下：
 
 ```
-db: # since：v1.1.0
+db: # v1.1.0 新增
   url: jdbc:mysql://localhost:3306/generator-demo
   username: root
   password: 
@@ -26,7 +26,7 @@ packageName: com.greedystar.test
 path:
   controller: controller
   service: service.impl
-  interf: service # since：v1.2.1
+  interf: service # v1.2.1 新增
   dao: dao
   entity: entity
   mapper: mybatis
