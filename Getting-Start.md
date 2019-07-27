@@ -11,25 +11,6 @@
 注：自1.1.0版本起，框架中移除了JDBC驱动的依赖，请用户自行在项目中添加所需的JDBC驱动依赖。
   
 ## 配置框架
-  
-### 定义模板文件
-  
-模板文件是代码生成的基础，框架为用户提供了默认的模板文件，位于 jar包 ftls/ 目录下，默认的模板提供了简单的CRUD代码，用户可根据项目的具体架构自定义模板文件，具体请请参考默认的 ftl 文件和模板文件参数说明。
-
-###  注意：
-
-####  若无自定义模板的需求，则无需进行以下操作，框架会使用默认代码模板。
-
-####  若需要自定义模板，则需在项目目录的 resources/ftls/ 目录下放置框架所需的所有模板文件，且保证模板文件名与默认一致。
-
-#### 示例如下 ：
-![image](https://github.com/GreedyStar/generator/raw/master/screenshots/ftl_examples.jpg)
-
-其中，Mapper.ftl 用于单表关系和一对多关系，Mapper_M2M.ftl为多对多关系。
-####  注意：
-自1.2.0版起，移除 Mapper_M2M.ftl，后续版本中单表、一对多、多对多关系均使用 Mapper.ftl 模板，请用户尤其注意新版本中代码模板自定义过程。
-
-自1.2.1版起，添加 Interface.ftl，用于支持Service层接口和实现类的代码结构。
 
 ### 配置公共参数
 
@@ -67,3 +48,22 @@ src/main/resources 目录下：
 ```
 mybatis/UserMapper.xml
 ```
+
+### 定义模板文件
+  
+模板文件是代码生成的基础，框架为用户提供了默认的模板文件，位于 jar包 ftls/ 目录下，默认的模板提供了简单的CRUD代码，用户可根据项目的具体架构自定义模板文件，具体请请参考默认的 ftl 文件和模板文件参数说明。
+
+###  注意：
+
+####  若无自定义模板的需求，则无需进行以下操作，框架会使用默认代码模板。
+
+####  若需要自定义模板，则需在项目目录的 resources/ftls/ 目录下放置框架所需的所有模板文件，且保证模板文件名与默认一致。
+
+#### 示例如下 ：
+![image](https://github.com/GreedyStar/generator/raw/master/screenshots/ftl_examples.jpg)
+
+其中，Mapper.ftl 用于单表关系和一对多关系，Mapper_M2M.ftl为多对多关系。
+####  注意：
+自1.2.0版起，移除 Mapper_M2M.ftl，后续版本中单表、一对多、多对多关系均使用 Mapper.ftl 模板，请用户尤其注意新版本中代码模板自定义过程。
+
+自1.2.1版起，添加 Interface.ftl，用于支持Service层接口和实现类的代码结构。
