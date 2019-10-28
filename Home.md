@@ -9,4 +9,4 @@ Generator 是一款基于数据库表生成相应Java代码的工具，代码模
 
 ### 各版本新特性请参考Release Note ：[GreedyStar/generator/Releases](https://github.com/GreedyStar/generator/releases)
 
-### 工具虽小，但希望能对广大Coder有所帮助。
+### 工具虽小，希望能对广大Coder有所帮助。
