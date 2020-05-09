@@ -64,7 +64,7 @@ mybatis/UserMapper.xml
 
 其中，Mapper.ftl 用于单表关系和一对多关系，Mapper_M2M.ftl为多对多关系。
 ####  注意：
-1. 采用自定义模板时，为了保证工具能够找到FreeMarker中声明的异常类，还需要在你的项目中添加FreeMarker的依赖，版本与工具中使用的一样即可，如下（若不添加次依赖，在生成代码时会提示找不到FreeMarker的异常类）：
+1. 采用自定义模板时，为了保证工具能够找到FreeMarker中声明的异常类，还需要在你的项目中添加FreeMarker的依赖，版本与工具中使用的一样即可，如下：
 ```
 <dependency>
     <groupId>org.freemarker</groupId>
@@ -72,6 +72,7 @@ mybatis/UserMapper.xml
     <version>2.3.23</version>
 </dependency>
 ```
+若不添加上述依赖，在生成代码时会提示找不到FreeMarker的异常类。
 
 2. 自1.2.0版起，移除 Mapper_M2M.ftl，后续版本中单表、一对多、多对多关系均使用 Mapper.ftl 模板，请用户尤其注意新版本中代码模板自定义过程。
 
