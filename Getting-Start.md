@@ -1,11 +1,11 @@
 ## 添加依赖
 
-目前最新版本1.2.1，pom中添加依赖如下：
+目前最新版本1.3.0，pom中添加依赖如下：
 ```
 <dependency>
     <groupId>com.greedystar</groupId>
     <artifactId>generator</artifactId>
-    <version>1.2.1</version>
+    <version>1.3.0</version>
 </dependency>
 ```
 注：自1.1.0版本起，框架中移除了JDBC驱动的依赖，请用户自行在项目中添加所需的JDBC驱动依赖。
@@ -23,6 +23,7 @@ db: # v1.1.0 新增
   password: 
 author: GreedyStar
 packageName: com.greedystar.test
+convertor: com.greedystar.test.convertor.CustomConvertor #v1.3.0新增
 path:
   controller: controller
   service: service.impl
@@ -31,8 +32,6 @@ path:
   entity: entity
   mapper: mybatis
 ```
-
-####  特别注意：path节点下的配置是可选的，例如不配置 controller，则框架不会为用户生成 Controller 层的相关代码。1.2.1 版本的新配置 interf 表示 Service 接口的包路径，若不配置则表示不使用接口加实现类的代码结构，框架不为用户生成Service接口。
 
 上述配置将会生成如下路径的代码和Mapper文件：
 
@@ -48,6 +47,11 @@ src/main/resources 目录下：
 ```
 mybatis/UserMapper.xml
 ```
+
+**特别注意**：
+1. path节点下的配置是可选的，例如不配置 controller，则框架不会为用户生成 Controller 层的相关代码。
+2. 1.2.1 版本的新配置 interf 表示 Service 接口的包路径，若不配置则表示不使用接口加实现类的代码结构，框架不为用户生成Service接口。
+3. 1.3.0 版本的心配置 convertor 用于将JDBC类型转换为Java类型，若不配置则采用默认的DefaultConvertor。
 
 ### 自定义模板文件
   
