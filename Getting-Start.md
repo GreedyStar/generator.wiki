@@ -1,7 +1,7 @@
 ## 添加依赖
 
 目前最新版本1.3.0，建议使用最新版，pom中添加依赖如下：
-```
+```xml
 <dependency>
     <groupId>com.greedystar</groupId>
     <artifactId>generator</artifactId>
@@ -16,7 +16,7 @@
 
 用户需在项目的 resources 目录下创建 generator.yaml 文件，配置代码生成器的公共参数 ，示例如下：
 
-```
+```yaml
 db: # v1.1.0 新增
   url: jdbc:mysql://localhost:3306/generator-demo
   username: root
@@ -36,7 +36,7 @@ path:
 上述配置将会生成如下路径的代码和Mapper文件：
 
 src/main/java 目录下：
-```
+```java
 com.greedystar.test.controller.UserController.java 
 com.greedystar.test.service.UserService.java 
 com.greedystar.test.service.impl.UserServiceImpl.java 
@@ -44,7 +44,7 @@ com.greedystar.test.dao.UserDao.java
 com.greedystar.test.entity.User.java
 ```
 src/main/resources 目录下：
-```
+```java
 mybatis/UserMapper.xml
 ```
 
@@ -79,7 +79,7 @@ resources
 **特别注意**：
 采用自定义模板时，为了保证工具能够找到FreeMarker中声明的异常类，还需要在你的项目中添加FreeMarker的依赖，版本与工具中使用的一样即可，若不添加上述依赖，在生成代码时会提示找不到FreeMarker的异常类
 如下：
-```
+```xml
 <dependency>
     <groupId>org.freemarker</groupId>
     <artifactId>freemarker</artifactId>
