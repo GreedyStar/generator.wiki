@@ -65,15 +65,15 @@ mybatis/UserMapper.xml
 
 #### 示例如下 ：
 ```
-└── resources 
-    └── ftls 
-        ├── Controller.ftl 
-        ├── Dao.ftl 
-        ├── Entity.ftl 
-        ├── Interface.ftl 
-        ├── Mapper.ftl 
-        ├── Mapper_M2M.ftl
-        ├── Service.ftl
+resources 
+└── ftls 
+    ├── Controller.ftl 
+    ├── Dao.ftl 
+    ├── Entity.ftl 
+    ├── Interface.ftl 
+    ├── Mapper.ftl 
+    ├── Mapper_M2M.ftl
+    └── Service.ftl
 ```
 
 其中，Mapper.ftl 用于单表关系和一对多关系，Mapper_M2M.ftl为多对多关系。
