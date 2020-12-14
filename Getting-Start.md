@@ -1,11 +1,11 @@
 ## 添加依赖
 
-目前最新版本1.3.0，建议使用最新版，pom中添加依赖如下：
+目前最新版本1.4.0，推荐使用最新版，pom中添加依赖如下：
 ```xml
 <dependency>
     <groupId>com.greedystar</groupId>
     <artifactId>generator</artifactId>
-    <version>1.3.0</version>
+    <version>1.4.0</version>
 </dependency>
 ```
 注：自1.1.0版本起，框架中移除了JDBC驱动的依赖，请用户自行在项目中添加所需的JDBC驱动依赖。
