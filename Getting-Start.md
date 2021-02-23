@@ -26,13 +26,13 @@ db: # since v1.1.0
 author: GreedyStar
 packageName: com.greedystar.test
 convertor: com.greedystar.test.convertor.CustomConvertor # since v1.3.0
-mybatisPlusEnable: false           # 启用mybatis-plus模式 since v1.4.0
-jpaEnable: false                   # 启用JPA模式 since v1.4.0
-swaggerEnable: true                # 启用swagger since v1.4.0
-lombokEnable: true                 # 启用lombok since v1.4.0
-idStrategy: AUTO                   # 主键生成策略 since v1.4.0
-fileOverride: true                 # 重名文件覆盖 since v1.4.0
-mapperUnderSource: false           # MyBatis映射文件放于source目录下 since v1.4.0
+mybatisPlusEnable: false # since v1.4.0 启用mybatis-plus模式
+jpaEnable: false         # since v1.4.0 启用JPA模式
+swaggerEnable: true      # since v1.4.0 启用swagger
+lombokEnable: true       # since v1.4.0 启用lombok
+idStrategy: AUTO         # since v1.4.0 主键生成策略
+fileOverride: true       # since v1.4.0 重名文件覆盖
+mapperUnderSource: false # since v1.4.0 MyBatis映射文件放于source目录下
 path:
   controller: controller
   service: service.impl
@@ -40,7 +40,7 @@ path:
   dao: dao
   entity: entity
   mapper: mybatis
-name:                              # 自定义文件名及类名，$s为固定占位符 since v1.4.0
+name: # since v1.4.0 自定义文件名及类名，$s为固定占位符 
   controller: $sAction
   service: $sServiceImpl
   interf: $sService
