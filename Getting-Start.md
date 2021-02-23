@@ -26,13 +26,13 @@ db: # since v1.1.0
 author: GreedyStar
 packageName: com.greedystar.test
 convertor: com.greedystar.test.convertor.CustomConvertor # since v1.3.0
-mybatisPlusEnable: true # 启用mybatis-plus模式 since v1.4.0
-jpaEnable: true # 启用JPA模式 since v1.4.0
-swaggerEnable: true # 启用swagger since v1.4.0
-lombokEnable: true # 启用lombok since v1.4.0
-idStrategy: AUTO # 主键生成策略 since v1.4.0
-fileOverride: true # 重名文件覆盖 since v1.4.0
-mapperUnderSource: true # MyBatis映射文件放于source目录下 since v1.4.0
+mybatisPlusEnable: false           # 启用mybatis-plus模式 since v1.4.0
+jpaEnable: false                   # 启用JPA模式 since v1.4.0
+swaggerEnable: true                # 启用swagger since v1.4.0
+lombokEnable: true                 # 启用lombok since v1.4.0
+idStrategy: AUTO                   # 主键生成策略 since v1.4.0
+fileOverride: true                 # 重名文件覆盖 since v1.4.0
+mapperUnderSource: false           # MyBatis映射文件放于source目录下 since v1.4.0
 path:
   controller: controller
   service: service.impl
@@ -40,7 +40,7 @@ path:
   dao: dao
   entity: entity
   mapper: mybatis
-name: # 自定义文件名及类名，$s为固定占位符 since v1.4.0
+name:                              # 自定义文件名及类名，$s为固定占位符 since v1.4.0
   controller: $sAction
   service: $sServiceImpl
   interf: $sService
@@ -53,11 +53,11 @@ name: # 自定义文件名及类名，$s为固定占位符 since v1.4.0
 
 src/main/java 目录下：
 ```java
-com.greedystar.test.controller.UserController.java 
+com.greedystar.test.controller.UserAction.java 
 com.greedystar.test.service.UserService.java 
 com.greedystar.test.service.impl.UserServiceImpl.java 
 com.greedystar.test.dao.UserDao.java 
-com.greedystar.test.entity.User.java
+com.greedystar.test.entity.UserDO.java
 ```
 src/main/resources 目录下：
 ```java
@@ -67,7 +67,8 @@ mybatis/UserMapper.xml
 **特别注意**：
 1. path节点下的配置是可选的，例如不配置 controller，则框架不会为用户生成 Controller 层的相关代码。
 2. 1.2.1 版本的新配置 interf 表示 Service 接口的包路径，若不配置则表示不使用接口加实现类的代码结构，框架不为用户生成Service接口。
-3. 1.3.0 版本的心配置 convertor 用于将JDBC类型转换为Java类型，若不配置则采用默认的DefaultConvertor。
+3. 1.3.0 版本的新配置 convertor 用于将JDBC类型转换为Java类型，若不配置则采用默认的DefaultConvertor。
+4. 1.4.0 版本中，JPA模式和Mybatis-Plus模式不可同时启用，切上述两个配置均未配置时，则采用默认的MyBatis模式。
 
 ### 自定义模板文件
   
