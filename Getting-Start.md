@@ -8,6 +8,8 @@
     <version>1.4.0</version>
 </dependency>
 ```
+各版本特性详见 ：[GreedyStar/generator/Releases](https://github.com/GreedyStar/generator/releases)
+
 注：自1.1.0版本起，框架中移除了JDBC驱动的依赖，请用户自行在项目中添加所需的JDBC驱动依赖。
   
 ## 配置框架
@@ -17,20 +19,34 @@
 用户需在项目的 resources 目录下创建 generator.yaml 文件，配置代码生成器的公共参数 ，示例如下：
 
 ```yaml
-db: # v1.1.0 新增
+db: # since v1.1.0
   url: jdbc:mysql://localhost:3306/generator-demo
   username: root
   password: 
 author: GreedyStar
 packageName: com.greedystar.test
-convertor: com.greedystar.test.convertor.CustomConvertor #v1.3.0新增
+convertor: com.greedystar.test.convertor.CustomConvertor # since v1.3.0
+mybatisPlusEnable: true # 启用mybatis-plus模式 since v1.4.0
+jpaEnable: true # 启用JPA模式 since v1.4.0
+swaggerEnable: true # 启用swagger since v1.4.0
+lombokEnable: true # 启用lombok since v1.4.0
+idStrategy: AUTO # 主键生成策略 since v1.4.0
+fileOverride: true # 重名文件覆盖 since v1.4.0
+mapperUnderSource: true # MyBatis映射文件放于source目录下 since v1.4.0
 path:
   controller: controller
   service: service.impl
-  interf: service # v1.2.1 新增
+  interf: service # since v1.2.1
   dao: dao
   entity: entity
   mapper: mybatis
+name: # 自定义文件名及类名，$s为固定占位符 since v1.4.0
+  controller: $sAction
+  service: $sServiceImpl
+  interf: $sService
+  dao: $sDao
+  entity: $sDO
+  mapper: $sMapper
 ```
 
 上述配置将会生成如下路径的代码和Mapper文件：
@@ -70,11 +86,8 @@ resources
     ├── Entity.ftl 
     ├── Interface.ftl 
     ├── Mapper.ftl 
-    ├── Mapper_M2M.ftl
     └── Service.ftl
 ```
-
-其中，Mapper.ftl 用于单表关系和一对多关系，Mapper_M2M.ftl为多对多关系。
 
 **特别注意**：
 采用自定义模板时，为了保证工具能够找到FreeMarker中声明的异常类，还需要在你的项目中添加FreeMarker的依赖，版本与工具中使用的一样即可，若不添加上述依赖，在生成代码时会提示找不到FreeMarker的异常类
@@ -87,6 +100,6 @@ resources
 </dependency>
 ```
 
-自1.2.0版起，移除 Mapper_M2M.ftl，后续版本中单表、一对多、多对多关系均使用 Mapper.ftl 模板，请用户尤其注意新版本中代码模板自定义过程。
+自1.2.0版起，移除 Mapper_M2M.ftl，后续版本中均使用 Mapper.ftl 模板，请用户尤其注意新版本中代码模板自定义过程。
 
 自1.2.1版起，添加 Interface.ftl，用于支持Service层接口和实现类的代码结构。
