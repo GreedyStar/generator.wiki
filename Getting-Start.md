@@ -64,7 +64,7 @@ src/main/resources 目录下：
 mybatis/UserMapper.xml
 ```
 
-**tips**：自1.4.0版本起，工具提供了通过编程进行配置的方式，详情请参考 [1.4.0特性](https://github.com/GreedyStar/generator/releases) 8. 添加通过编程进行配置的方式。
+**tips**：自1.4.0版本起，工具提供了通过编程进行配置的方式，详情请参考 [【1.4.0特性】](https://github.com/GreedyStar/generator/releases) 中 小节 8. 添加通过编程进行配置的方式。
 
 **特别注意**：
 1. path节点下的配置是可选的，例如不配置 controller，则框架不会为用户生成 Controller 层的相关代码。
